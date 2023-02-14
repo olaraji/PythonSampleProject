@@ -23,10 +23,6 @@ const showSchema = mongoose.Schema({
         type: Number,
         required: true
     },
-    description: {
-        type: String,
-        required: true
-    },
     cast: {
         type: Array,
         required: true
