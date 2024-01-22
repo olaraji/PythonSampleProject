@@ -99,7 +99,6 @@ router.put("/:showID", (req, res, next) => {
       });
 });
 
-
 // Handle incoming PATCH requests to /shows/:showID
 router.patch("/:showID", (req, res, next) => {
     const id = req.params.showID;
